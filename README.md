@@ -161,9 +161,7 @@ Add your application screenshots here:
 - Enhanced conversational memory for follow-up questions.
 - Support for additional video platforms and file formats.
 
-## 👨‍💻 Contributors
 
-**Team Project — 2 Members**
 
 Built using Python, LangChain, Groq LLMs, RAG, Whisper, and Sarvam AI.
 
