@@ -1,12 +1,12 @@
 # 🎥 AI Video Assistant
 
-An AI-powered application that transforms video and audio content into searchable, interactive knowledge. It automatically extracts audio, generates transcripts, summarizes content, and allows users to ask questions about the video using Retrieval-Augmented Generation (RAG).
+An AI-powered application that transforms video and audio content into searchable, interactive knowledge. It automatically extracts audio, generates transcripts, summarizes content and allows users to ask questions about the video using Retrieval-Augmented Generation (RAG).
 
 ## 🚀 Overview
 
-AI Video Assistant combines speech-to-text technology, Large Language Models (LLMs), and RAG to make video content easier to understand and explore.
+AI Video Assistant combines speech-to-text technology, Large Language Models (LLMs) and RAG to make video content easier to understand and explore.
 
-Users can process video or audio content, generate transcripts in English and Hinglish, obtain AI-powered summaries, and interact with the content through a conversational question-answering interface.
+Users can process video or audio content, generate transcripts in English and Hinglish, obtain AI-powered summaries and interact with the content through a conversational question-answering interface.
 
 ## ✨ Key Features
 
@@ -45,7 +45,7 @@ Users can process video or audio content, generate transcripts in English and Hi
 6. **Vector Embeddings:** Generate embeddings and store transcript chunks in ChromaDB.
 7. **AI Processing:** Use LangChain and Groq LLMs for summarization and content analysis.
 8. **Question Answering:** Retrieve relevant transcript chunks and generate context-aware answers using RAG.
-9. **Output:** Display transcripts, summaries, insights, and answers through Streamlit.
+9. **Output:** Display transcripts, summaries, insights and answers through Streamlit.
 
 ## 🏗️ System Architecture
 
@@ -163,6 +163,6 @@ Add your application screenshots here:
 
 
 
-Built using Python, LangChain, Groq LLMs, RAG, Whisper, and Sarvam AI.
+Built using Python, LangChain, Groq LLMs, RAG, Whisper and Sarvam AI.
 
 ---
